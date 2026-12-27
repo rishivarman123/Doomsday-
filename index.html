@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Regent of Ruin</title>
+<style>
+body{margin:0;overflow:hidden;background:#140c1f;color:#f5e9d6;font-family:Georgia,serif;touch-action:none;user-select:none}
+#hud{position:fixed;left:16px;top:12px;right:16px;pointer-events:none;text-shadow:0 2px 4px #000}
+.bar{width:min(320px,70vw);height:10px;background:#0008;margin:4px 0}.bar i{display:block;height:100%;width:100%}
+#hp{background:#e0485a}#foe{background:#f0b44c}
+#screen{position:fixed;inset:0;display:grid;place-content:center;text-align:center;padding:24px;background:#140c1fdd}
+h1{font-size:clamp(36px,8vw,80px);margin:0}button{font:20px Georgia;padding:12px 32px;background:#f0b44c;border:0;cursor:pointer}
+</style></head><body>
+<div id="hud"><div id="stats"></div><div class="bar"><i id="hp"></i></div><div id="name"></div><div class="bar"><i id="foe"></i></div></div>
+<div id="screen"><div><h1 id="title">Regent of Ruin</h1><p id="msg">The world ends tonight. Eight champions stand in your way.<br>Defeat them and take their power.</p><button id="start">Begin the last day</button></div></div>
+<script type="module" src="/src/main.js"></script></body></html>
